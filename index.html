@@ -141,6 +141,8 @@
     @media (max-width: 820px) {
       .bio-card { grid-template-columns: 1fr; gap: 26px; padding: 26px 22px; }
       .bio-side h3 { font-size: 24px; margin-bottom: 16px; }
+      .bio-text p.lead { font-size: 17px; line-height: 1.8; }
+      .bio-text p { font-size: 16px; }
     }
     .contact-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
     .contact-note { font-family: Arial, sans-serif; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
@@ -183,19 +185,21 @@
     .audio-player { width: 100%; height: 34px; margin-bottom: 12px; }
     .action-row { display: flex; flex-wrap: wrap; gap: 8px; }
 
-    .album-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; align-items: start; }
+    .album-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
     .album-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 18px;
+      display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: 28px; align-items: center;
     }
+    .album-info { padding: 6px 10px 6px 0; }
     .album-cover {
       width: 100%; aspect-ratio: 1 / 1; object-fit: cover;
-      border-radius: 6px; margin-bottom: 14px; background: #171211; display: block;
+      border-radius: 6px; background: #171211; display: block;
     }
     .album-card .edition {
       font-family: Arial, sans-serif; font-size: 11px; letter-spacing: 0.13em;
       color: var(--crimson); text-transform: uppercase;
     }
-    .album-card h3 { font-size: 23px; font-weight: 500; margin: 4px 0 12px; }
+    .album-card h3 { font-size: 26px; font-weight: 500; margin: 6px 0 18px; }
     .link-row { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .btn {
@@ -215,26 +219,15 @@
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
       font-family: Arial, sans-serif; font-size: 12px; color: var(--muted);
     }
-    .footer-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-    .sacem-pill {
-      display: inline-block;
-      background: #130e0c;
-      border: 1px solid #c9a45c;
-      color: #e3c88a;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.24em;
-      padding: 8px 14px;
-      border-radius: 3px;
-      text-transform: uppercase;
-    }
-    .sacem-mark { display: flex; align-items: center; gap: 8px; }
-    .sacem-mark img { height: 26px; width: auto; display: block; border-radius: 3px; }
 
     @media (max-width: 760px) {
       .page { padding: 20px 16px 64px; }
-      .video-card, .album-grid { grid-template-columns: 1fr; }
+      .video-card, .album-card { grid-template-columns: 1fr; }
+      .album-info { padding: 4px 2px 6px; }
       .hero-banner h1 { font-size: 34px; }
+    }
+  .bio-text p, .video-info p {
+      text-align: justify; text-justify: inter-word; hyphens: none;
     }
   </style>
 </head>
@@ -277,24 +270,24 @@
     <section>
       <div class="section-head">
         <span class="section-index">02</span>
-        <h2>Promos & Sessions</h2>
+        <h2>Watch</h2>
       </div>
 
       <div class="video-stack">
-        <article class="video-card" data-video-id="uw2JsEAZgZk" data-watch-url="https://youtu.be/uw2JsEAZgZk">
+        <article class="video-card" data-video-id="008COMXLHAo" data-watch-url="https://youtu.be/008COMXLHAo?si=yq6XhTYcj0vXt2H1">
           <div class="thumb-frame">
-            <img class="yt-thumb" data-id="uw2JsEAZgZk" src="https://i.ytimg.com/vi/uw2JsEAZgZk/maxresdefault.jpg" alt="Tafasel Album Promo" />
-            <button type="button" class="play-overlay" aria-label="Play Tafasel Album">
+            <img class="yt-thumb" data-id="008COMXLHAo" src="https://i.ytimg.com/vi/008COMXLHAo/maxresdefault.jpg" alt="ZNAGLAH | Official Artist Biography" />
+            <button type="button" class="play-overlay" aria-label="Play ZNAGLAH | Official Artist Biography">
               <span class="play-circle">Play</span>
             </button>
           </div>
           <div class="video-info">
-            <div class="tag">Official Promo</div>
-            <h3>Tafasel Album</h3>
-            <p>Official album promo - instrumental fusion blending Egyptian heritage with expressive piano.</p>
+            <div class="tag">Biography</div>
+            <h3>ZNAGLAH | Official Artist Biography</h3>
+            <p>ZNAGLAH live performance highlights and artistic profile.</p>
             <div class="action-row">
               <button type="button" class="btn play-trigger">Play</button>
-              <a class="btn outline" href="https://youtu.be/uw2JsEAZgZk" target="_blank" rel="noopener">Play on YouTube</a>
+              <a class="btn outline" href="https://youtu.be/008COMXLHAo?si=yq6XhTYcj0vXt2H1" target="_blank" rel="noopener">Play on YouTube</a>
             </div>
             <div class="embed-note"></div>
           </div>
@@ -302,14 +295,14 @@
 
         <article class="video-card" data-video-id="rF_HbHy8-Os" data-watch-url="https://youtu.be/rF_HbHy8-Os">
           <div class="thumb-frame">
-            <img class="yt-thumb" data-id="rF_HbHy8-Os" data-local="ALBUM_hodoo.jpg" src="https://i.ytimg.com/vi/rF_HbHy8-Os/maxresdefault.jpg" alt="Calm Piano Session" />
-            <button type="button" class="play-overlay" aria-label="Play Calm Piano">
+            <img class="yt-thumb" data-id="rF_HbHy8-Os" data-local="ALBUM_hodoo.jpg" src="https://i.ytimg.com/vi/rF_HbHy8-Os/maxresdefault.jpg" alt="Shwayet Hodoo – Official Previews" />
+            <button type="button" class="play-overlay" aria-label="Play Shwayet Hodoo – Official Previews">
               <span class="play-circle">Play</span>
             </button>
           </div>
           <div class="video-info">
-            <div class="tag">Piano Session</div>
-            <h3>Calm Piano</h3>
+            <div class="tag">Album 1</div>
+            <h3>Shwayet Hodoo – Official Previews</h3>
             <p>Intimate piano reflections crafted for calm evenings.</p>
             <div class="action-row">
               <button type="button" class="btn play-trigger">Play</button>
@@ -319,20 +312,20 @@
           </div>
         </article>
 
-        <article class="video-card" data-video-id="008COMXLHAo" data-watch-url="https://youtu.be/008COMXLHAo?si=yq6XhTYcj0vXt2H1">
+        <article class="video-card" data-video-id="uw2JsEAZgZk" data-watch-url="https://youtu.be/uw2JsEAZgZk">
           <div class="thumb-frame">
-            <img class="yt-thumb" data-id="008COMXLHAo" src="https://i.ytimg.com/vi/008COMXLHAo/maxresdefault.jpg" alt="ZNAGLAH Official Artist Biography and Live Performance Promo" />
-            <button type="button" class="play-overlay" aria-label="Play Official Artist Biography and Live Performance Promo">
+            <img class="yt-thumb" data-id="uw2JsEAZgZk" src="https://i.ytimg.com/vi/uw2JsEAZgZk/maxresdefault.jpg" alt="Tafasel – Official Previews" />
+            <button type="button" class="play-overlay" aria-label="Play Tafasel – Official Previews">
               <span class="play-circle">Play</span>
             </button>
           </div>
           <div class="video-info">
-            <div class="tag">Biography & Live</div>
-            <h3>Official Artist Biography & Live Performance Promo</h3>
-            <p>ZNAGLAH live performance highlights and artistic profile.</p>
+            <div class="tag">Album 2</div>
+            <h3>Tafasel – Official Previews</h3>
+            <p>Official album preview - instrumental fusion blending Egyptian heritage with expressive piano.</p>
             <div class="action-row">
               <button type="button" class="btn play-trigger">Play</button>
-              <a class="btn outline" href="https://youtu.be/008COMXLHAo?si=yq6XhTYcj0vXt2H1" target="_blank" rel="noopener">Play on YouTube</a>
+              <a class="btn outline" href="https://youtu.be/uw2JsEAZgZk" target="_blank" rel="noopener">Play on YouTube</a>
             </div>
             <div class="embed-note"></div>
           </div>
@@ -366,19 +359,22 @@
 
       <div class="album-grid">
         <article class="album-card">
-          <img class="album-cover" src="ALBUM_hodoo.jpg" alt="Shwayet Hodoo - Calm Piano Album Cover" />
-          <div class="edition">ALBUM 01 - Piano</div>
-          <h3>Shwayet Hodoo - Calm Piano Album</h3>
+          <img class="album-cover" src="ALBUM_hodoo.jpg" alt="Shwayet Hodoo Album Cover" />
+          <div class="album-info">
+          <div class="edition">ALBUM 01</div>
+          <h3>Shwayet Hodoo</h3>
           <div class="link-row">
             <a class="btn" href="https://tinyurl.com/htadbpss" target="_blank" rel="noopener">Play on Spotify</a>
             <a class="btn outline" href="https://tinyurl.com/yu6pxm28" target="_blank" rel="noopener">Play on Apple Music</a>
             <a class="btn outline" href="https://tinyurl.com/3z7ydc93" target="_blank" rel="noopener">Play on YouTube Music</a>
             <a class="btn outline" href="https://tinyurl.com/2mf5e5a8" target="_blank" rel="noopener">Play on Anghami</a>
           </div>
+          </div>
         </article>
 
         <article class="album-card">
           <img class="album-cover" src="ALBUM_tafasel.jpg" alt="Tafasel Cover" />
+          <div class="album-info">
           <div class="edition">ALBUM 02</div>
           <h3>Tafasel</h3>
           <div class="link-row">
@@ -386,6 +382,7 @@
             <a class="btn outline" href="https://music.apple.com/us/album/tafasel/6798245927" target="_blank" rel="noopener">Play on Apple Music</a>
             <a class="btn outline" href="https://tinyurl.com/2rhrdvpt" target="_blank" rel="noopener">Play on YouTube Music</a>
             <a class="btn outline" href="https://tinyurl.com/ydjdtmne" target="_blank" rel="noopener">Play on Anghami</a>
+          </div>
           </div>
         </article>
       </div>
@@ -411,13 +408,6 @@
 
     <footer>
       <div>© ZNAGLAH - All Rights Reserved</div>
-      <div class="footer-right">
-        <span class="sacem-pill">Member of SACEM</span>
-        <div class="sacem-mark">
-          <img id="sacem-img" src="logo_SACEM.png" alt="SACEM Logo" />
-          <span>SACEM Registered Works</span>
-        </div>
-      </div>
     </footer>
   </div>
 
